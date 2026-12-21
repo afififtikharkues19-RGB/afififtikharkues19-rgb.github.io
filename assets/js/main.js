@@ -21,7 +21,7 @@ if (portrait) portrait.src = 'assets/images/profile/afif-iftikhar.webp';
 const experienceItems = document.querySelectorAll('#experience .timeline-item');
 if (experienceItems[0]) {
   const time = experienceItems[0].querySelector('.time');
-  if (time) time.textContent = 'Jan 2024–Present';
+  if (time) time.textContent = 'Jan 2024–Dec 2024';
 }
 if (experienceItems[1]) {
   const role = experienceItems[1].querySelector('.role-type');
